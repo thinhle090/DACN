@@ -1,0 +1,15 @@
+Để chạy run.bat, cần 9 file (không phải 16):
+Danh sách 9 file cần thiết
+1. run.bat - Script chạy
+2. malware_checker_enhanced.py - File chính
+feature_extractors/ (4 files):
+3. feature_extractors/__init__.py
+4. feature_extractors/image_extractor.py
+5. feature_extractors/audio_extractor.py
+6. feature_extractors/static_extractor.py
+fusion/ (3 files):
+7. fusion/__init__.py
+8. fusion/feature_fusion.py
+9. fusion/decision_routing.py
+Tổng: 9 file
+Tất cả 9 file đều có sẵn. Bạn có thể chạy run.bat ngay.
